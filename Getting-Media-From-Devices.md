@@ -1,6 +1,5 @@
 ##### from olympus camera:
-- set import program to rename files into this format: MMddyyyy_HHmmss
-- (need to make sure `MonthDayYearTime` is the `FilenameTester` being used).
+- set import program to rename files into this format: yyyyMMdd_HHmmss
 
 ##### from iphones:
 
